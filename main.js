@@ -2,33 +2,33 @@ const projects = [
   {
     name: 'TriageSync',
     tech: 'React / Express / MongoDB',
-    description: 'A full-stack workspace for reviewing and prioritizing support tickets. Its paginated API lets reviewers work through larger queues in manageable batches.',
+    description: 'A full-stack application for reviewing and prioritizing support tickets. The React frontend retrieves ticket records from an Express REST API backed by MongoDB. The API returns paginated results with the current page, page size, total record count, and total page count, which the frontend uses to render pagination controls for large queues.',
     links: [
       ['GitHub', 'https://github.com/BIBEK-Roy-1/engnf1-fullstack-BIBEK-Roy-1'],
       ['Live demo', 'https://engnf1-fullstack-bibek-roy-1.vercel.app/']
     ]
   },
   {
-    name: 'E-commerce REST API',
-    tech: 'Express / MongoDB / OpenAPI',
-    description: 'A REST API for product discovery, ratings, and shopping carts. JWT protects user routes, and interactive Swagger documentation lets developers explore the endpoints.',
-    links: [
-      ['GitHub', 'https://github.com/BIBEK-Roy-1/ecommerce-rest-api'],
-      ['Live API demo', 'https://ecommerce-rest-api-chgz.onrender.com/api-docs/']
-    ]
-  },
-    {
     name: 'Flight Booking API',
     tech: 'Node.js / JWT / MongoDB',
-    description: 'A layered REST API for managing flight records. The service validates routes, schedules, seat counts, and fares before saving records to MongoDB.',
+    description: 'A Node.js and Express REST API for creating, retrieving, updating, and deleting flight records in MongoDB. Router, controller, service, and repository layers separate HTTP handling, business rules, and database access. The service checks flight number uniqueness, requires distinct origins and destinations, enforces arrival after departure, and validates seat counts and fares. JWT middleware authenticates requests to protected endpoints.',
     links: [
       ['GitHub', 'https://github.com/BIBEK-Roy-1/flight-booking-api']
     ]
   },
   {
+    name: 'E-commerce REST API',
+    tech: 'Express / MongoDB / OpenAPI',
+    description: 'An Express REST API that supports account registration and sign-in, product CRUD, catalog filtering, product ratings, and user-specific shopping carts. It uses Mongoose for MongoDB persistence, bcrypt for password hashing, JWT middleware for authentication, and Winston for application logging. The Render deployment includes Swagger UI for exploring and testing endpoints documented with OpenAPI 3.',
+    links: [
+      ['GitHub', 'https://github.com/BIBEK-Roy-1/ecommerce-rest-api'],
+      ['Live API demo', 'https://ecommerce-rest-api-chgz.onrender.com/api-docs/']
+    ]
+  },
+  {
     name: 'Trackers',
-    tech: 'Responsive Web Design',
-    description: 'A responsive e-commerce storefront with product listings, category navigation, and promotional sections designed for desktop and mobile browsing.',
+    tech: 'Frontend / Responsive Web Design',
+    description: 'A frontend e-commerce storefront that organizes product discovery through category navigation, catalog listings, and promotional sections. The responsive layout adapts to desktop and mobile viewport sizes so visitors can browse categories and scan product listings across devices. The site is deployed on GitHub Pages.',
     links: [
       ['GitHub', 'https://github.com/BIBEK-Roy-1/Trackers-Website'],
       ['Live demo', 'https://bibek-roy-1.github.io/Trackers-Website/']
@@ -36,8 +36,8 @@ const projects = [
   },
   {
     name: 'Meghla',
-    tech: 'Crochet Web App',
-    description: 'A web app for exploring handmade crochet creations.',
+    tech: 'Full-Stack Web App',
+    description: 'A full-stack catalog application for handmade crochet creations. The frontend presents the collection in a browsing interface, while the backend supplies the catalog data displayed to visitors. The application is deployed on Vercel.',
     links: [
       ['GitHub', 'https://github.com/BIBEK-Roy-1/Crochet_App'],
       ['Live demo', 'https://crochet-app-omega.vercel.app/']
