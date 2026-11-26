@@ -1,5 +1,206 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f8f5"><title>Bibek Roy — Developer Portfolio</title><meta name="description" content="Explore Bibek Roy's backend and full-stack projects and explore an interactive 3D skills board."><link rel="stylesheet" href="style.css"></head><body><header><div class="wrap nav"><nav aria-label="Main navigation"><a href="#overview" class="active">Overview</a><a href="#work">Projects</a><a href="#about">About</a></nav></div></header><main class="wrap"><section class="hero" id="overview"><figure class="portrait"><img src="bibek.webp" alt="Bibek Roy on a rooftop"><img class="portrait-color" src="bibek.webp" alt="" aria-hidden="true"></figure><div class="intro"><div class="eyebrow"><span class="line"></span> DEVELOPER PORTFOLIO</div><h1>Bibek Roy<span>.</span></h1><h2>Backend &amp; Full-Stack Developer</h2><p>I build APIs, design databases, and bring them together in full-stack applications. Final-year IT student at Jalpaiguri Government Engineering College.</p><div class="actions"><a class="primary" href="https://github.com/BIBEK-Roy-1">GitHub <span aria-hidden="true">↗</span></a><a class="secondary" href="https://www.naukri.com/code360">Code360 <span aria-hidden="true">↗</span></a><a class="secondary" href="https://in.linkedin.com/in/bibek011">LinkedIn <span aria-hidden="true">↗</span></a></div></div></section>
-<section class="skillboard" aria-labelledby="board-title"><div class="board-head"><h2 id="board-title">Skills</h2></div><div class="modules"><article class="module"><div class="module-head"><h3>Programming Languages</h3><span class="chip" aria-hidden="true">{ }</span></div><ul><li>Java</li><li>C++</li><li>Python</li><li>JavaScript</li><li>C</li><li>SQL</li></ul></article><article class="module"><div class="module-head"><h3>Frontend</h3><span class="chip" aria-hidden="true">◇</span></div><ul><li>React.js</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Bootstrap</li></ul></article><article class="module"><div class="module-head"><h3>Backend</h3><span class="chip" aria-hidden="true">λ</span></div><ul><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT Authentication</li><li>MVC Architecture</li></ul></article><article class="module"><div class="module-head"><h3>Databases</h3><span class="chip" aria-hidden="true">DB</span></div><ul><li>MongoDB</li><li>MySQL</li></ul></article><article class="module"><div class="module-head"><h3>Data Analysis &amp; Visualization</h3><span class="chip" aria-hidden="true">∑</span></div><ul><li>NumPy</li><li>Pandas</li><li>Matplotlib</li></ul></article><article class="module"><div class="module-head"><h3>Tools &amp; Platforms</h3><span class="chip" aria-hidden="true">⌘</span></div><ul><li>Git</li><li>GitHub</li><li>Postman</li><li>Swagger/OpenAPI</li><li>Render</li><li>Vercel</li><li>Multer</li></ul></article><article class="module"><div class="module-head"><h3>System Design and Software Architecture</h3><span class="chip" aria-hidden="true">⊞</span></div><strong class="design-focus">HLD &amp; LLD</strong><ul class="design-list"><li>SOLID Principles</li><li>Design Patterns</li></ul></article></div></section>
-<section id="work"><div class="sectionhead"><h2>Selected projects<span>.</span></h2></div><div id="projects"></div></section>
-<section id="about"><div class="sectionhead"><h2>About me<span>.</span></h2><a class="linkedin" href="https://in.linkedin.com/in/bibek011" target="_blank" rel="noopener noreferrer" aria-label="Open Bibek Roy’s LinkedIn profile" title="LinkedIn"><svg width="28" height="28" viewbox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0a66c2"></rect><path fill="white" d="M4 9h3v11H4zm1.5-5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM9 9h3v1.5c.7-1.1 1.9-1.8 3.5-1.8 3.4 0 4.5 2.1 4.5 5V20h-3.2v-5.8c0-1.6-.3-2.7-1.9-2.7-1.7 0-2.5 1.2-2.5 3V20H9z"></path></svg></a></div><div class="about-content"><p>I’m a final-year B.Tech student in Information Technology at Jalpaiguri Government Engineering College. I earned my Diploma in Electrical Engineering from Rajganj Government Polytechnic.</p><h3>Achievements &amp; Hobbies</h3><ul><li><strong>IITM Advanced Certification.</strong> Earned three Certificates of Excellence and three Certificates of Completion in DSA &amp; Java and Full-Stack Web Development.</li><li><strong>Code360 badges.</strong> Earned 21 DSA topic badges and the Leaderboard Legend, Ace Coder, Consistent Coder, and Code Crusader honors.</li><li><strong>Competitive coding and problem solving.</strong> Solved nearly 500 distinct coding problems and made more than 1,400 submissions on Code360.</li></ul></div></section></main><footer class="wrap"><span>Bibek Roy</span><a href="#overview">Back to top ↑</a></footer><script src="main.js"></script><script src="portrait.js" defer></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f8f5" />
+    <title>Bibek Roy — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Explore Bibek Roy's backend and full-stack projects and explore an interactive 3D skills board."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <nav aria-label="Main navigation">
+          <a href="#overview" class="active">Overview</a
+          ><a href="#work">Projects</a><a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero" id="overview">
+        <div class="portrait-group">
+          <figure class="portrait">
+            <img src="bibek.webp" alt="Bibek Roy on a rooftop" /><img
+              class="portrait-color"
+              src="bibek.webp"
+              alt=""
+              aria-hidden="true"
+            />
+          </figure>
+          <p class="portrait-hint">Hover to reveal the original colors</p>
+        </div>
+        <div class="intro">
+          <div class="eyebrow">
+            <span class="line"></span> DEVELOPER PORTFOLIO
+          </div>
+          <h1>Bibek Roy<span>.</span></h1>
+          <h2>Backend &amp; Full-Stack Developer</h2>
+          <p>
+            I build APIs, design databases, and bring them together in
+            full-stack applications. Final-year IT student at Jalpaiguri
+            Government Engineering College.
+          </p>
+          <div class="actions">
+            <a class="primary" href="https://github.com/BIBEK-Roy-1"
+              >GitHub <span aria-hidden="true">↗</span></a
+            ><a class="secondary" href="https://www.naukri.com/code360"
+              >Code360 <span aria-hidden="true">↗</span></a
+            ><a class="secondary" href="https://in.linkedin.com/in/bibek011"
+              >LinkedIn <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="skillboard" aria-labelledby="board-title">
+        <div class="board-head"><h2 id="board-title">Skills</h2></div>
+        <div class="modules">
+          <article class="module">
+            <div class="module-head">
+              <h3>Programming Languages</h3>
+              <span class="chip" aria-hidden="true">{ }</span>
+            </div>
+            <ul>
+              <li>Java</li>
+              <li>C++</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>C</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+          <article class="module">
+            <div class="module-head">
+              <h3>Frontend</h3>
+              <span class="chip" aria-hidden="true">◇</span>
+            </div>
+            <ul>
+              <li>React.js</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>Bootstrap</li>
+            </ul>
+          </article>
+          <article class="module">
+            <div class="module-head">
+              <h3>Backend</h3>
+              <span class="chip" aria-hidden="true">λ</span>
+            </div>
+            <ul>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>REST APIs</li>
+              <li>JWT Authentication</li>
+              <li>MVC Architecture</li>
+            </ul>
+          </article>
+          <article class="module">
+            <div class="module-head">
+              <h3>Databases</h3>
+              <span class="chip" aria-hidden="true">DB</span>
+            </div>
+            <ul>
+              <li>MongoDB</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+          <article class="module">
+            <div class="module-head">
+              <h3>Data Analysis &amp; Visualization</h3>
+              <span class="chip" aria-hidden="true">∑</span>
+            </div>
+            <ul>
+              <li>NumPy</li>
+              <li>Pandas</li>
+              <li>Matplotlib</li>
+            </ul>
+          </article>
+          <article class="module">
+            <div class="module-head">
+              <h3>Tools &amp; Platforms</h3>
+              <span class="chip" aria-hidden="true">⌘</span>
+            </div>
+            <ul>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Postman</li>
+              <li>Swagger/OpenAPI</li>
+              <li>Render</li>
+              <li>Vercel</li>
+              <li>Multer</li>
+            </ul>
+          </article>
+          <article class="module">
+            <div class="module-head">
+              <h3>System Design and Software Architecture</h3>
+              <span class="chip" aria-hidden="true">⊞</span>
+            </div>
+            <strong class="design-focus">HLD &amp; LLD</strong>
+            <ul class="design-list">
+              <li>SOLID Principles</li>
+              <li>Design Patterns</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section id="work">
+        <div class="sectionhead">
+          <h2>Selected projects<span>.</span></h2>
+        </div>
+        <div id="projects"></div>
+      </section>
+      <section id="about">
+        <div class="sectionhead">
+          <h2>About me<span>.</span></h2>
+        </div>
+        <div class="about-content">
+          <div class="about-bio">
+            <p class="bio-lead">
+              I’m Bibek Roy, a final-year B.Tech student in Information
+              Technology at Jalpaiguri Government Engineering College.
+            </p>
+            <p>
+              <strong
+                >I completed my diploma in Electrical Engineering at Rajganj
+                Government Polytechnic.</strong
+              >
+            </p>
+            <p>
+              I enjoy building full-stack applications, with a particular
+              interest in backend development. I like figuring out how a feature
+              should work end to end, from designing the API and structuring the
+              data to connecting it to the user interface.
+            </p>
+          </div>
+          <h3>Achievements &amp; Hobbies</h3>
+          <ul>
+            <li>
+              <strong>IITM Advanced Certification.</strong> Earned three
+              Certificates of Excellence and three Certificates of Completion in
+              DSA &amp; Java and Full-Stack Web Development.
+            </li>
+            <li>
+              <strong>Code360 badges.</strong> Earned 21 DSA topic badges and
+              the Leaderboard Legend, Ace Coder, Consistent Coder, and Code
+              Crusader honors.
+            </li>
+            <li>
+              <strong>Competitive coding and problem solving.</strong> Solved
+              nearly 500 distinct coding problems and made more than 1,400
+              submissions on Code360.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Bibek Roy</span><a href="#overview">Back to top ↑</a>
+    </footer>
+    <script src="main.js"></script>
+    <script src="portrait.js" defer></script>
+  </body>
+</html>
