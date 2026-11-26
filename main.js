@@ -2,12 +2,19 @@ const projects = [
   {
     name: 'TriageSync',
     tech: 'React / Express / MongoDB',
-    description: 'A full-stack workspace for reviewing and prioritizing support tickets. Its paginated API lets reviewers work through larger queues in manageable batches.'
+    description: 'A full-stack workspace for reviewing and prioritizing support tickets. Its paginated API lets reviewers work through larger queues in manageable batches.',
+    links: [
+      ['GitHub', 'https://github.com/BIBEK-Roy-1/engnf1-fullstack-BIBEK-Roy-1'],
+      ['Live demo', 'https://engnf1-fullstack-bibek-roy-1.vercel.app/']
+    ]
   },
   {
     name: 'Flight Booking API',
     tech: 'Node.js / JWT / MongoDB',
-    description: 'A layered REST API for managing flight records. The service validates routes, schedules, seat counts, and fares before saving records to MongoDB.'
+    description: 'A layered REST API for managing flight records. The service validates routes, schedules, seat counts, and fares before saving records to MongoDB.',
+    links: [
+      ['GitHub', 'https://github.com/BIBEK-Roy-1/flight-booking-api']
+    ]
   },
   {
     name: 'E-commerce REST API',
@@ -19,19 +26,22 @@ const projects = [
     ]
   },
   {
-    name: 'Inventory Management System',
-    tech: 'Node.js / Express / EJS',
-    description: 'A server-rendered inventory application built with MVC. It uses form validation, session handling, and product image uploads to support day-to-day stock management.'
-  },
-  {
-    name: 'Real-Time Chat Room',
-    tech: 'Node.js / Socket.IO',
-    description: 'A browser-based chat application that lets users join named rooms and exchange messages in real time. Socket.IO handles connections and room-scoped message delivery.'
-  },
-  {
     name: 'Trackers',
     tech: 'Responsive Web Design',
-    description: 'A responsive e-commerce storefront with product listings, category navigation, and promotional sections designed for desktop and mobile browsing.'
+    description: 'A responsive e-commerce storefront with product listings, category navigation, and promotional sections designed for desktop and mobile browsing.',
+    links: [
+      ['GitHub', 'https://github.com/BIBEK-Roy-1/Trackers-Website'],
+      ['Live demo', 'https://bibek-roy-1.github.io/Trackers-Website/']
+    ]
+  },
+  {
+    name: 'Meghla',
+    tech: 'Crochet Web App',
+    description: 'A web app for exploring handmade crochet creations.',
+    links: [
+      ['GitHub', 'https://github.com/BIBEK-Roy-1/Crochet_App'],
+      ['Live demo', 'https://crochet-app-omega.vercel.app/']
+    ]
   }
 ];
 
